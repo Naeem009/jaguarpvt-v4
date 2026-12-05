@@ -159,5 +159,23 @@
     "requirements": [
       "Developer"
     ]
+  },
+  {
+    "slug": "oracle-developer-2",
+    "title": "oracle developers",
+    "department": "Information Technology",
+    "location": "Faisalabad",
+    "employmentType": "full-time",
+    "experience": "2-3 yeards",
+    "vacancies": 1,
+    "pinned": true,
+    "published": true,
+    "applicationDeadline": "2026-12-06",
+    "overview": [
+      "test entry"
+    ],
+    "requirements": [
+      "text entry"
+    ]
   }
 ]
